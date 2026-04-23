@@ -1,20 +1,8 @@
 {
   "qq_number": "1436439651",
   "group_number": "694288746",
-  "updated_at": "2026-04-22T16:19:17.022017",
+  "updated_at": "2026-04-23T15:52:37.133715",
   "skins": [
-    {
-      "name": "蓝屿纪",
-      "file": "蓝屿纪-音效一.bds",
-      "thumb": "蓝屿纪-音效一.bds_py_26_light_thumb.png",
-      "full": "蓝屿纪-音效一.bds_py_26_light.png"
-    },
-    {
-      "name": "蓝屿纪",
-      "file": "蓝屿纪-音效二.bds",
-      "thumb": "蓝屿纪-音效二.bds_py_26_light_thumb.png",
-      "full": "蓝屿纪-音效二.bds_py_26_light.png"
-    },
     {
       "name": "乐妍贴纸底包1",
       "file": "蓝屿纪-音效二.bdi",
@@ -26,6 +14,18 @@
       "file": "蓝屿纪-音效一.bdi",
       "thumb": "蓝屿纪-音效一.bdi_py_26_light_thumb.png",
       "full": "蓝屿纪-音效一.bdi_py_26_light.png"
+    },
+    {
+      "name": "蓝屿纪",
+      "file": "蓝屿纪-音效一.bds",
+      "thumb": "蓝屿纪-音效一.bds_py_26_light_thumb.png",
+      "full": "蓝屿纪-音效一.bds_py_26_light.png"
+    },
+    {
+      "name": "蓝屿纪",
+      "file": "蓝屿纪-音效二.bds",
+      "thumb": "蓝屿纪-音效二.bds_py_26_light_thumb.png",
+      "full": "蓝屿纪-音效二.bds_py_26_light.png"
     }
   ]
 }
